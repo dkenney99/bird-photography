@@ -101,8 +101,8 @@ window.PHOTOS = [
     latin: "Nannopterum auritum",
     group: "Cormorants & Anhingas",
     place: "UC Davis Arboretum",
-    date: "2026-12-06",
+    date: "2026-11-16",
     note: "Perched on low overhanging branches above the water with wings spread wide to dry in the sun.",
   }
-  
+
 ];
