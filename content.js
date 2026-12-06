@@ -87,7 +87,7 @@ window.PHOTOS = [
     note: "A campus rafter strolling the walkway, with bearded toms fanning their tail feathers.",
   },
   {
-    file: "Black-Phoebe.jpg",
+    file: "Black-Phoebe.jpeg",
     bird: "Black Phoebe",
     latin: "Sayornis nigricans",
     group: "Tyrant Flycatchers",
