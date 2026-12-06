@@ -74,7 +74,7 @@ window.PHOTOS = [
     latin: "Aphelocoma californica",
     group: "Jays, Magpies & Crows",
     place: "ARC Pavilion, UC Davis",
-    date: "2026-12-06",
+    date: "2026-11-24",
     note: "Perched atop the bus stop sign beneath the live oaks, keeping a bold lookout.",
   },
   {
@@ -83,7 +83,7 @@ window.PHOTOS = [
     latin: "Meleagris gallopavo",
     group: "Grouse, Quail & Allies",
     place: "Mondavi Center, UC Davis",
-    date: "2026-12-06",
+    date: "2026-10-23",
     note: "A campus rafter strolling the walkway, with bearded toms fanning their tail feathers.",
   },
   {
@@ -92,8 +92,17 @@ window.PHOTOS = [
     latin: "Sayornis nigricans",
     group: "Tyrant Flycatchers",
     place: "UC Davis Arboretum",
-    date: "2026-12-06",
+    date: "2026-10-28",
     note: "Perched low on an overhanging branch above the water, scanning for passing insects.",
+  },
+  {
+    file: "Double-crested-cormorant.jpeg",
+    bird: "Double-crested Cormorant",
+    latin: "Nannopterum auritum",
+    group: "Cormorants & Anhingas",
+    place: "UC Davis Arboretum",
+    date: "2026-12-06",
+    note: "Perched on low overhanging branches above the water with wings spread wide to dry in the sun.",
   }
-
+  
 ];
