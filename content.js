@@ -24,7 +24,7 @@ window.SITE = {
   // The About section at the bottom. Leave an empty line between
   // paragraphs. Use backticks (`) around this one, not quotes.
   about: `I recently picked up bird photography during my move up north to Davis for Law School. 
-  Feel free to reach out or send me any of your own awesome pictures`,
+  Feel free to reach out or send me any of your own awesome pictures.`,
 
   // Your email address, or "" to hide the email link.
   email: "danielkenney99@yahoo.com",
